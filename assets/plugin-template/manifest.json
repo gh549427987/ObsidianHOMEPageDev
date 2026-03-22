@@ -1,0 +1,10 @@
+{
+  "id": "plugin-template",
+  "name": "Plugin Template",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "A template for Obsidian homepage plugins",
+  "author": "Author",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
